@@ -1,0 +1,92 @@
+{
+  "pricing_page_enabled": true,
+  "pricing_stats_cache_ttl_minutes": 60,
+  "pro_monthly_price": 499,
+  "pro_regular_price": 999,
+  "founding_member_total_spots": 100,
+  "founding_supporter_limit": 100,
+  "price_lock_months": 12,
+  "dynamic_urls": {
+    "CHROME_STORE": "https://link.aiautomationwithamit.in/AutoSift-B2B-Lead-Automation",
+    "CHROME_STORE_SHORT": "https://link.aiautomationwithamit.in/AutoSift-B2B-Lead-Automation",
+    "CHROME_STORE_REVIEW": "https://link.aiautomationwithamit.in/review-chrome-web-store",
+    "YOUTUBE_DEMO": "https://www.youtube.com/watch?v=YhuECkYdVWs",
+    "REFERRAL_GUIDE": "https://www.youtube.com/@AIAutomationwithAmit?sub_confirmation=1",
+    "UNINSTALL_SURVEY": "https://autosift.aiautomationwithamit.in/uninstall-feedback"
+  },
+  "welcome_video_url": "https://www.youtube.com/watch?v=YhuECkYdVWs",
+  "safety_rules_video": {
+    "url": "https://www.youtube.com/watch?v=YhuECkYdVWs",
+    "text": "How AutoSift - Purchase, Shortlist & Hide IndiaMART Leads Automatically"
+  },
+  "WHATSAPP_COMMUNITY": {
+    "url": "https://link.aiautomationwithamit.in/AutoSift-WhatsApp-Community"
+  },
+  "whatsapp_settings": {
+    "WHATSAPP_URL": "https://web.whatsapp.com/send"
+  },
+  "support_email": "autosiftindia+support@gmail.com",
+  "contributor_rewards": {
+    "min_days": 7,
+    "badge_for_all": true,
+    "base_days_pro": 30,
+    "monthly_price": 1499,
+    "base_days_free": 15,
+    "max_contributors": 4,
+    "public_credit_for_all": true
+  },
+  "emergency_notification": {
+    "enabled": false
+  },
+  "indiamart_recovery_config": {
+    "ttl_minutes": 30,
+    "troubleshoot_menu_mode": "on_issue",
+    "outage_banner": {
+      "enabled": false,
+      "incident_id": null
+    },
+    "otp_engine": {
+      "enabled": true,
+      "auto_click_verify_enabled": true,
+      "poll_interval_ms": 2500,
+      "inactivity_watchdog_ms": 840000,
+      "max_resends": 3,
+      "accepted_otp_lengths": [4, 6],
+      "allow_single_combined_input": true,
+      "verify_btn_text_hints": ["verify with otp", "verify via otp", "verify otp", "get otp"],
+      "submit_btn_text_hints": ["submit", "verify", "verify otp", "confirm"],
+      "resend_btn_text_hints": ["resend", "resend otp", "send again", "get new otp"],
+      "otp_error_keywords": ["invalid", "incorrect", "wrong", "expired", "mismatch", "failed"],
+      "rate_limit_text_phrases": [
+        "unusually high activity",
+        "reached the request limit",
+        "verify your mobile number with otp"
+      ],
+      "exhausted_lead_keywords": [
+        "already contacted",
+        "already purchased",
+        "already consumed",
+        "exhausted",
+        "not available",
+        "expired",
+        "permissible sellers"
+      ],
+      "shortlisted_text_hints": ["shortlisted"]
+    },
+    "http_429": {
+      "enabled": true,
+      "cooldown_min_ms": 180000,
+      "cooldown_max_ms": 300000,
+      "single_probe_enabled": true,
+      "body_phrases": ["429 too many requests", "too many requests"]
+    },
+    "auto_pause": {
+      "consecutive_error_threshold": 3,
+      "max_recovery_cycles": 3
+    },
+    "canary": {
+      "instant_failure_beacon_enabled": true,
+      "failure_beacon_throttle_minutes": 15
+    }
+  }
+}
